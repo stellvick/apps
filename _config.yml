@@ -1,0 +1,5 @@
+title: stellvick apps
+url: https://stellvick.github.io
+baseurl: /apps
+issues: https://github.com/stellvick/apps/issues
+exclude: [README.md]

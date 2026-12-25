@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="{{ page.summary | escape }}">
+<title>{{ page.title | escape }}</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<main>
+{{ content }}
+</main>
+<footer>
+<a href="{{ '/' | relative_url }}">All apps</a>
+<a href="{{ site.issues }}">Contact</a>
+</footer>
+</body>
+</html>
